@@ -61,6 +61,3 @@ pip install -r requirements.txt로 모듈 한번에 설치
 huggingface llm 두가지 사용법
 1. HuggingFace Hub에 배포된 모델로 Inference 하는 방법 (해당 방법의 경우 API를 사용하는 것)
 2. HuggingFace Hub에 모델을 Local에서 Inference 하는 방법 (로컬 머신에 충분한 GPU가 존재해야함)
-
-
-
